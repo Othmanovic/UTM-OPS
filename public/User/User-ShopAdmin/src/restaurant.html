@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Shop Page</title>
+    <link href="main.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css?family=Roboto:100,100i,300,300i,400,400i,500,500i,700,700i,900,900i&amp;subset=cyrillic,cyrillic-ext"
+          rel="stylesheet">
+          <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+    <script src="https://kit.fontawesome.com/a076d05399.js"></script>
+    
+
+</head>
+<body>
+<header class="header" id="header">
+    <div class="header__wrapper">
+        <div class="header__logo--wrapper">
+            <!-- <a class="header__logo" href="https://www.ubereats.com/uk-UA/"></a> -->
+            <label class="logo">UTM-OPS</label>
+
+        </div>
+        <!-- <div class="delivery-terms__wrapper">
+            <div class="delivery-terms">
+                <button class="delivery-terms__time" type="button">ASAP</button>
+                <span class="delivery-terms__span">to</span>
+                <label class="delivery-terms__label">
+                    <input type="text" class="delivery-terms__input" placeholder="Your location">
+                </label>
+            </div>
+        </div> -->
+        <div class="authorization-options__wrapper">
+            <button class="authorization-options">Sign In</button>
+            <button class="authorization-options authorization-options--register">Register</button>
+            <!-- <a href="https://www.ubereats.com/ru-UA/checkout/">
+                <img src="components/authorization-options/images/basket.svg" alt="basket">
+            </a> -->
+            <!-- popup add button -->
+            <div class="popup" id="popup-1">
+                <div class="content">
+                 <div class="close-btn" onclick="togglePopup()">
+                  ×</div>
+                  
+             <h1>Create a Service</h1> 
+               <div class="input-field"><input value="Name of Service" ="text" class="validate"></div>
+               <div class="input-field"><input value="Price of Service" ="text" class="validate"></div>
+               <input type="file" id="real-file" hidden="hidden" />
+               <button type="button" id="custom-button">Choose an image</button>
+               <span id="custom-text">No file chosen, yet.</span>
+                 <!-- <p>Don't have an account? <a href="/signup.html">Sign Up</a></p> -->
+                   
+                  
+                </div>
+               </div>
+               <button onclick="togglePopup()" class="authorization-options authorization-options--register">Add</button>
+               <button class="shop-settings " > <i class="fa fa-gear"></i></button>
+
+               <!-- end of popup -->
+        </div>
+    </div>
+</header>
+<div class="container" id="container">
+<div class="restaurant-preview__background" id="restaurant-background">
+    <div class="restaurant-preview__wrapper">
+        <div class="restaurant-preview">
+            <span class="restaurant-preview__title">Agugu Shop</span>
+            <div class="restaurant-preview__footer">
+                <span class="restaurant-preview__price">5 people in the queue</span>
+                <span class="restaurant-preview__time">40-50 Min</span>
+            </div>
+        </div>
+    </div>
+</div>
+<div class="restaurant-menu__nav">
+    <ul class="restaurant-menu">
+        <li><a class="restaurant-menu__card" href="javascript:void(0)">Black & White</a></li>
+        <li><a class="restaurant-menu__card" href="javascript:void(0)">Colored</a></li>
+        <li><a class="restaurant-menu__card" href="javascript:void(0)">Thesis</a></li>
+        <li><a class="restaurant-menu__card" href="javascript:void(0)">Urgent</a></li>
+        <li><a class="restaurant-menu__card" href="javascript:void(0)">3D printing</a></li>
+        <li><a class="restaurant-menu__card" href="javascript:void(0)">T-shirt</a></li>
+    </ul>
+</div>
+<div class="restaurant-choose__wrapper">
+    <div class="restaurant-choose">
+        <span class="restaurant-choose__city">Services</span>
+        <!-- <p class="no-service-yet">No services yet, please add the services provided by your shop.</p> -->
+        <ul class="restaurant-choose__first">
+            <li>
+                <a href="javascript:void(0)" class="restaurant-card">
+                    <div class="restaurant-card__content">
+                        <span class="restaurant-card__title ">Black & White</span>
+                        <button class="restaurant-card__title " > <i class="fa fa-gear"></i></button>
+                        <span class="restaurant-card__options"> 5 minutes minimum</span>
+                        <span class="restaurant-card__price">0.20 Cents per page </span>
+                    </div>
+                    <img src="components/restaurant-card/images/black & white.jpg" alt="food_picture">
+                </a>
+            </li>
+            <li>
+                <a href="javascript:void(0)" class="restaurant-card">
+                    <div class="restaurant-card__content">
+                        <span class="restaurant-card__title ">Colored </span>
+                        <button class="restaurant-card__title " > <i class="fa fa-gear"></i></button>
+                        <span class="restaurant-card__options"></span>
+                        <span class="restaurant-card__price">0.40 Cents per page</span>
+                    </div>
+                    <img src="components/restaurant-card/images/colored.jpg" alt="food_picture">
+                </a>
+            </li>
+        </ul>
+        <ul class="restaurant-choose__second">
+            <li>
+                <a href="javascript:void(0)" class="restaurant-card">
+                    <div class="restaurant-card__content">
+                        <span class="restaurant-card__title ">3D Printing</span>
+                        <button class="restaurant-card__title " > <i class="fa fa-gear"></i></button>
+                        <span class="restaurant-card__options"></span>
+                        <span class="restaurant-card__price">2 MYR per item</span>
+                    </div>
+                    <img src="components/restaurant-card/images/3D.jpg" alt="food_picture">
+                </a>
+            </li>
+            <li>
+                <a href="javascript:void(0)" class="restaurant-card">
+                    <div class="restaurant-card__content">
+                        <span class="restaurant-card__title ">T-shirt printing</span>
+                        <button class="restaurant-card__title " > <i class="fa fa-gear"></i></button>
+                        <span class="restaurant-card__options"></span>
+                        <span class="restaurant-card__price">10 MYR per t-shirt</span>
+                    </div>
+                    <img src="components/restaurant-card/images/tshirt.jpg" alt="food_picture">
+                </a>
+            </li>
+        </ul>
+        <ul class="restaurant-choose__third">
+            <li>
+                <a href="javascript:void(0)" class="restaurant-card ">
+                    <div class="restaurant-card__content">
+                        <span class="restaurant-card__title ">Urgent printing</span>
+                        <button class="restaurant-card__title " > <i class="fa fa-gear"></i></button>
+                        <span class="restaurant-card__options"></span>
+                        <span class="restaurant-card__price">1.5 MYR per page</span>
+                    </div>
+                    <img src="components/restaurant-card/images/Urgent.jpg" alt="food_picture">
+                </a>
+            </li>
+            <li>
+                <a href="javascript:void(0)" class="restaurant-card">
+                    <div class="restaurant-card__content">
+                        <span class="restaurant-card__title ">Thesis printing</span>
+                        <button class="restaurant-card__title " > <i class="fa fa-gear"></i></button>
+                        <span class="restaurant-card__options"></span>
+                        <span class="restaurant-card__price">16 MYR per thesis</span>
+                    </div>
+                    <img src="components/restaurant-card/images/thesis.jpg" alt="food_picture">
+                </a>
+            </li>
+        </ul>
+    </div>
+</div>
+<!-- <footer class="footer">
+    <div class="footer__wrapper">
+        <img src="components/footer/images/white-logo.svg" alt="footer">
+    </div>
+</footer> -->
+<!-- ///////////////////////////////////////////////////////////////////////////.//////////// -->
+</div>
+<div class="footer">
+    <div class="footer-content">
+
+      <div class="footer-section about">
+        <h1 class="logo-text">UTM-OPS</h1>
+        <p>
+          UTM-OPs is a fictional blog conceived for the purpose of a tutorial on YouTube.
+          However, Awa has a blog called pieceofadvice.org where he writes truly inspiring stuff.
+        </p>
+        <div class="contact">
+          <span><i class="fas fa-phone"></i> &nbsp; 123-456-789</span>
+          <span><i class="fas fa-envelope"></i> &nbsp; Othman.elhammali@gmail.com</span>
+        </div>
+        <div class="socials">
+          <a href="#"><i class="fab fa-facebook"></i></a>
+          <a href="#"><i class="fab fa-instagram"></i></a>
+          <a href="#"><i class="fab fa-twitter"></i></a>
+          <a href="#"><i class="fab fa-youtube"></i></a>
+        </div>
+      </div>
+
+      <div class="footer-section links">
+        <h2>Quick Links</h2>
+        <br>
+        <ul>
+          <a href="#">
+            <li>Events</li>
+          </a>
+          <a href="#">
+            <li>Team</li>
+          </a>
+          <a href="#">
+            <li>Mentores</li>
+          </a>
+          <a href="#">
+            <li>Gallery</li>
+          </a>
+          <a href="#">
+            <li>Terms and Conditions</li>
+          </a>
+        </ul>
+      </div>
+
+      <div class="footer-section contact-form">
+        <h2>Contact us</h2>
+        <br>
+        <form action="index.html" method="post">
+          <input type="email" name="email" class="text-input contact-input" placeholder="Your email address...">
+          <textarea rows="4" name="message" class="text-input contact-input" placeholder="Your message..."></textarea>
+          <button type="submit" class="btn btn-big contact-btn">
+            <i class="fas fa-envelope"></i>
+            Send
+          </button>
+        </form>
+      </div>
+
+    </div>
+
+    <div class="footer-bottom">
+      &copy; utmops.com | Designed by Othman Alhadiri
+    </div>
+  </div>
+</body>
+
+<script src="../add-service-script.js"></script>
+</html>

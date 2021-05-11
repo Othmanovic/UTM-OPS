@@ -1,0 +1,65 @@
+<html>
+
+<head>
+    <title>Order Detalis</title>
+    <meta name='viewport' content='width=device-width, initial-scale=1'>
+    <link href='https://www.soengsouy.com/favicon.ico' rel='icon' type='image/x-icon' />
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+    <!-- library validate -->
+    <script src="https://ajax.googleapis.com/ajax/libs/jquery/1.11.3/jquery.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/twitter-bootstrap/3.3.5/js/bootstrap.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/jquery.validation/1.16.0/jquery.validate.js"></script>
+    <script src="https://cdn.jsdelivr.net/jquery.validation/1.16.0/additional-methods.js"></script>
+    <script src="https://kit.fontawesome.com/a076d05399.js"></script>
+
+    <script src='https://kit.fontawesome.com/a076d05399.js'></script>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <main>
+        <div class="container">
+            <div class="cover"></div>
+            <div class="content">
+                <!-- <div class="nav">
+                        
+                    </div> -->
+                <div class="content-body">
+
+                    <div class="black-label">
+                        <span class="title"><b>Black & white</b></span>
+                        <div class="details">
+                            <label for="npages"><i class="fa fa-book"></i> Number of Pages</label>
+                            <input type="text" id="fname" name="fullname" placeholder="50" required>
+                            <label for="email"><i class="fa fa-envelope"></i> Email</label>
+                            <input type="text" id="email" name="email" placeholder="soeng.souy@gmail.com" required>
+                            <label for="adr"><i class="fa fa-id-card"></i> Matric No</label>
+                            <input type="text" id="adr" name="matric" placeholder="A17CS4030" required>
+                            <!-- File upload -->
+                            <input type="file" accept="image/*,.pdf" id="real-file" hidden="hidden" onchange="return fileValidation()" />
+                            <button type="button" id="custom-button">CHOOSE A FILE</button>
+                            <span id="custom-text">No file chosen, yet.</span>
+                        </div>
+                        <hr>
+
+                        <button type="submit" class="submit-btn">Continue to Checkout</button>
+
+
+                        <!-- <div class="prix">
+                            <span><b>$612.00</b></span>
+                                    <span class="crt">Add to card</span>
+                                </div>
+                            </div>
+                            
+                            
+                        </div> -->
+
+                    </div>
+                </div>
+    </main>
+
+</body>
+<script src="fileUpload.js"></script>
+
+</html>

@@ -1,0 +1,87 @@
+/* .card{
+  margin-bottom: 25px;
+
+} */
+
+.restaurant-card {
+  width: 500px;
+  height: 180px;
+  margin-right: 20px;
+  border: 1px solid rgba(117, 117, 117, 0.2);
+  box-sizing: border-box;
+  border-radius: 2px;
+  display: flex;
+  justify-content: space-between;
+  text-decoration: none;
+}
+
+.restaurant-card__content {
+  padding: 18px 0 18px 18px;
+  display: flex;
+  flex-direction: column;
+}
+
+.restaurant-card__content button{
+  width: 30px;
+  font-size:14x;
+  border-radius: 5px;
+  color: var(--font_black);;
+  /* margin-left: 50px;
+  margin-right: 5px; */
+  float: left;
+  margin-right: 10px;
+  
+}
+
+.restaurant-card__title{
+  font-size: 16px;
+  line-height: 24px;
+  color: var(--font_black);
+  /* margin-right: 50px; */
+  
+  
+}
+
+.restaurant-card__options {
+  font-size: 13px;
+  line-height: 21px;
+  color: var(--font_grey);
+  height: 80px;
+  display: flex;
+}
+
+.restaurant-card__price {
+  font-weight: 500;
+  font-size: 15px;
+  line-height: 21px;
+  color: var(--font_black);
+}
+
+.last-line{
+  display: inline-block;
+}
+
+.card__time{
+  display: inline-block;
+  color: rgb(133, 122, 122);
+}
+
+.accept, .deny{
+display: inline-block;
+width: 80px;
+height: 30px;
+color: white;
+font-weight: bold;
+float: right;
+margin-right: 10px;
+
+}
+
+.accept{
+  background-color: maroon;
+}
+
+.deny{
+  background-color: darkgray;
+  
+}

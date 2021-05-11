@@ -1,0 +1,40 @@
+.authorization-options__wrapper {
+  display: flex;
+  align-items: center;
+  float: right;
+}
+
+.authorization-options {
+  width: 80px;
+  height: 40px;
+  background-color: white;
+  color: maroon;
+  /* border: 1px solid var(--border_grey); */
+  border: 1px solid maroon;
+  background: none;
+}
+
+.authorization-options:hover{
+  background-color: maroon;
+  color: white;
+  border: 2px solid white;
+
+}
+
+
+.authorization-options--register {
+  /* background: var(--background_black); */
+  background: maroon;
+  color: var(--white);
+  border: none;
+  margin: 0 16px 0 27px;
+
+  
+}
+
+/* .authorization-options--register:hover{
+  background: white;
+  color: maroon;
+  border: 1px solid maroon;
+
+} */

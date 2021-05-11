@@ -1,0 +1,32 @@
+.header {
+  background: white;
+  box-shadow: 0 0 16px rgba(38, 38, 38, 0.16);
+  position: absolute;
+  width: 100%;
+  /* background-color: maroon; */
+
+}
+label.logo{
+  color: maroon;
+  float: left;
+  font-size: 35px;
+  line-height: 80px;
+  /* padding: 0 10px; */
+  font-weight: bold;
+  font-family: montserrat;
+}
+
+
+.header__wrapper {
+  display: flex;
+  width: 1000px;
+  margin: 0 auto;
+  justify-content: space-between;
+}
+
+.header__logo li {
+  display: block;
+  width: 121px;
+  height: 100%;
+  background: url(images/header-logo.svg) no-repeat center;
+}

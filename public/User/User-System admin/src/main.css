@@ -1,0 +1,133 @@
+@import "variables.css";
+@import "components/header/header.css";
+@import "components/search/search.css";
+@import "components/delivery-terms/delivery-terms.css";
+@import "components/authorization-options/authorization-options.css";
+@import "components/card/card.css";
+@import "components/footer/footer.css";
+@import "components/restaurant-choose/restaurant-choose.css";
+@import "components/restaurant-preview/restaurant-preview.css";
+@import "components/restaurant-menu/restaurant-menu.css";
+@import "components/restaurant-card/restaurant-card.css";
+
+* {
+  box-sizing: border-box;
+  font-family: var(--main_font);
+}
+
+body {
+  margin: 0;
+}
+
+/* ///////////////////////       System Admin List       ////////////////////////////// */
+
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@200;400;600&display=swap');
+
+*{
+	list-style: none;
+	font-family: 'Montserrat', sans-serif;
+	margin: 0;
+	padding: 0;
+	box-sizing: border-box;
+}
+
+body{
+	background: #ebecf1;
+	color: #b3b9b9;
+}
+
+#inbox-icon{
+  font-size: 30px;
+  color: maroon;
+}
+
+.view_item img{
+	width: 75px;
+}
+
+.wrapper{
+	width: 800px;
+	margin: 20px auto;
+  margin-top: 100px;
+}
+
+
+.view_main{
+	background: #fff;
+	border-radius: 3px;
+	padding: 15px;
+}
+
+.list-view .view_item {
+	background: #fff;
+	border: 1px solid #e2efe1;
+	margin: 10px;
+	padding: 10px 20px;
+	display: flex;
+	align-items: center;
+}
+
+.list-view .view_item:last-child{
+	margin-bottom: 0;
+}
+
+.list-view .view_item .vi_left{
+	margin-right: 25px;
+}
+
+.view_item .title{
+	font-weight: 600;
+}
+
+.view_item .content{
+	margin: 5px 0;
+	font-size: 14px;
+	line-height: 22px;
+	font-weight: 200;
+  color: black;
+}
+
+.view_item .accept-btn, .ignore-btn{
+	width: 125px;
+	background: #4abd3e;
+	padding: 8px 5px;
+	border-radius: 3px;
+	color: #fff;
+	text-align: center;
+	font-weight: 200;
+	cursor: pointer;
+  display: inline-block;
+}
+
+.view_item .accept-btn{
+  background-color: maroon;
+}
+
+.view_item .ignore-btn{
+  background-color: darkgray;
+}
+
+.view_item .btn:hover{
+	background: #3bd62b;
+}
+
+.grid-view{
+	width: 100%;
+}
+
+.grid-view .view_item {
+	display: inline-block;
+    border: 1px solid #e2efe1;
+    width: 230px;
+    padding: 25px;
+    text-align: center;
+    margin: 10px;
+}
+
+.grid-view .view_item .vi_left{
+	margin-bottom: 10px;
+}
+
+.grid-view .view_item .btn{
+	margin: 0 auto;
+}

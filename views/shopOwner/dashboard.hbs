@@ -1,0 +1,269 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Shop Admin Home</title>
+    <link href="/main.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css?family=Roboto:100,100i,300,300i,400,400i,500,500i,
+    700,700i,900,900i&amp;subset=cyrillic,cyrillic-ext"
+          rel="stylesheet">
+    <script src="https://kit.fontawesome.com/a076d05399.js"></script>
+
+</head>
+<body>
+<header class="header">
+    <div class="header__wrapper">
+        <div class="header__logo--wrapper"> 
+            <!-- <a class="header__logo" href="https://www.ubereats.com/uk-UA/"></a> -->
+            <label class="logo">UTM-OPS</label>
+            </a>
+        </div>
+        <!-- <div class="delivery-terms__wrapper">
+            <div class="delivery-terms">
+                <button class="delivery-terms__time" type="button">ASAP</button>
+                <span class="delivery-terms__span">to</span>
+                <label class="delivery-terms__label">
+                    <input type="text" class="delivery-terms__input" placeholder="Your location">
+                </label>
+            </div>
+        </div> -->
+{{!-- ///////////////////////////////////////////////////// --}}
+        {{!-- The pop up for adding a service --}}
+{{!-- <div class="popup" id="popup-1">
+                <div class="content">
+                 <div class="close-btn" onclick="togglePopup()">
+                  ×</div>
+                  
+             <h1>Create a Service</h1> 
+               <div class="input-field"><input value="Name of Service" ="text" class="validate"></div>
+               <div class="input-field"><input value="Price of Service" ="text" class="validate"></div>
+               <input type="file" id="real-file" hidden="hidden" />
+               <button type="button" id="custom-button">Choose an image</button>
+               <span id="custom-text">No file chosen, yet.</span>
+                 <!-- <p>Don't have an account? <a href="/signup.html">Sign Up</a></p> -->
+                   
+                  
+                </div>
+               </div>
+              
+
+               <!-- end of popup -->
+        </div> --}}
+
+        {{!-- ///////////////////////////////////////////////////////////// --}}
+        <div class="authorization-options__wrapper">
+            {{!-- <button class="authorization-options">Sign In</button> --}}
+            <button  onclick="togglePopup()"  class="authorization-options ">Add</button>
+            <a href="/auth/logout"><button class="authorization-options authorization-options--register" >Logout</button></a>
+            <!-- <a href="https://www.ubereats.com/ru-UA/checkout/">
+                <img src="/components/authorization-options/images/basket.svg" alt="basket-logo">
+            </a> -->
+        </div>
+    </div>
+</header>
+<div class="restaurant-choose__wrapper">
+    <div class="restaurant-choose">
+        <label class="search__label">
+            <input type="text" class="search" placeholder="Search for a shop or service">
+        </label>
+        <span class="restaurant-choose__city">Upcomimg Prints</span>
+        <ul class="restaurant-choose__first">
+          
+         {{#each orders}}
+         
+            <li>
+                <a href="https://dimavasilenko.github.io/uber-eats/src/restaurant.html" class=" card ">
+                    <img src="/components/card/images/pexels_3.jpg" alt="food_picture"
+                         class="card__photo">
+                    <span class="card__restaurant ">{{product.productName}}</span>
+                    <span class="card__cuisines">{{numPages}} Pages</span>
+                    <span class="card__cuisines">total price: {{totalPrice}} MYR</span>
+                    <div class="last-line">
+                      <span class="card__time">{{status}}</span>
+                      <button class="deny">Deny</button>
+                      <button class="accept">Accept</button>
+                   </div>
+                </a>
+            </li>
+         {{/each}}
+        </ul>
+        <ul class="restaurant-choose__second">
+            <li>
+                <a href="https://dimavasilenko.github.io/uber-eats/src/restaurant.html" class="card">
+                    <img src="/components/card/images/pexels_4.jpg" alt="food_picture"
+                         class="card__photo">
+                    <span class="card__restaurant ">Black & white</span>
+                    <span class="card__cuisines">3 pages</span>
+                    <div class="last-line">
+                      <span class="card__time">20 - 30 Min</span>
+                      <button class="deny">Deny</button>
+                      <button class="accept">Accept</button>
+                   </div>
+                </a>
+            </li>
+            <li>
+                <a href="https://dimavasilenko.github.io/uber-eats/src/restaurant.html" class="card">
+                    <img src="/components/card/images/pexels_5.jpg" alt="food_picture"
+                         class="card__photo">
+                    <span class="card__restaurant ">3D printing</span>
+                    <span class="card__cuisines">7 items</span>
+                    <div class="last-line">
+                      <span class="card__time">50 - 60 Min</span>
+                      <button class="deny">Deny</button>
+                      <button class="accept">Accept</button>
+                   </div>
+                </a>
+            </li>
+            <li>
+                <a href="https://dimavasilenko.github.io/uber-eats/src/restaurant.html" class="card">
+                    <img src="/components/card/images/pexels_6.jpg" alt="food_picture"
+                         class="card__photo">
+                    <span class="card__restaurant ">Colored</span>
+                    <span class="card__cuisines">5 pages </span>
+                    <div class="last-line">
+                      <span class="card__time">25 - 35 Min</span>
+                      <button class="deny">Deny</button>
+                      <button class="accept">Accept</button>
+                   </div>
+                </a>
+            </li>
+        </ul>
+        <ul class="restaurant-choose__third">
+            <li>
+                <a href="https://dimavasilenko.github.io/uber-eats/src/restaurant.html" class="card">
+                    <img src="/components/card/images/pexels_7.jpg" alt="food_picture"
+                         class="card__photo">
+                    <span class="card__restaurant ">Thesis</span>
+                    <span class="card__cuisines">110 pages </span>
+                    <div class="last-line">
+                      <span class="card__time">2 days</span>
+                      <button class="deny">Deny</button>
+                      <button class="accept">Accept</button>
+                   </div>
+                </a>
+            </li>
+            <li>
+                <a href="https://dimavasilenko.github.io/uber-eats/src/restaurant.html" class="card">
+                    <img src="/components/card/images/pexels_8.jpg" alt="food_picture"
+                         class="card__photo">
+                    <span class="card__restaurant ">Black & white</span>
+                    <span class="card__cuisines">9 pages</span>
+                    <div class="last-line">
+                      <span class="card__time">20 - 30 Min</span>
+                      <button class="deny">Deny</button>
+                      <button class="accept">Accept</button>
+                   </div>
+                </a>
+            </li>
+            <li>
+                <a href="https://dimavasilenko.github.io/uber-eats/src/restaurant.html" class="card">
+                    <img src="/components/card/images/pexels_9.jpg" alt="food_picture"
+                         class="card__photo">
+                    <span class="card__restaurant ">Black & white</span>
+                    <span class="card__cuisines">6 pages </span>
+                    <div class="last-line">
+                      <span class="card__time">20 - 30 Min</span>
+                      <button class="deny">Deny</button>
+                      <button class="accept">Accept</button>
+                   </div>
+                </a>
+            </li>
+        </ul>
+    </div>
+</div>
+<!-- <footer class="footer">
+    <div class="footer__wrapper"> <label class="footer-logo">UTM-OPS</label>
+         <img src="/components/footer/images/white-logo.svg" alt="footer">
+    </div>
+</footer> -->
+
+ <!-- footer -->
+ <div class="footer">
+    <div class="footer-content">
+
+      <div class="footer-section about">
+        <h1 class="logo-text">UTM-OPS</h1>
+        <p>
+          UTM-OPs is a fictional blog conceived for the purpose of a tutorial on YouTube.
+          However, Awa has a blog called pieceofadvice.org where he writes truly inspiring stuff.
+        </p>
+        <div class="contact">
+          <span><i class="fas fa-phone"></i> &nbsp; 0173205480</span>
+          <span><i class="fas fa-envelope"></i> &nbsp; Othman.elhammali@gmail.com</span>
+        </div>
+        <div class="socials">
+          <a href="#"><i class="fab fa-facebook"></i></a>
+          <a href="#"><i class="fab fa-instagram"></i></a>
+          <a href="#"><i class="fab fa-twitter"></i></a>
+          <a href="#"><i class="fab fa-youtube"></i></a>
+        </div>
+      </div>
+
+      <div class="footer-section links">
+        <h2>Quick Links</h2>
+        <br>
+        <ul>
+          <a href="https://sso.utm.my/login" target="_blank">
+            <li>MyUTM Portal</li>
+          </a>
+          <a href="https://www.utm.my/" target="_blank">
+            <li>UTM Official Website</li>
+          </a>
+          <a href="https://www.utm.my/directory/staff/hazinah" target="_blank">
+            <li>About</li>
+          </a>
+          <a href="https://cyberconsol.cybersecurity.my/terms-conditions" target="_blank">
+            <li>Terms and Conditions</li>
+          </a>
+        </ul>
+      </div>
+
+      <div class="footer-section contact-form">
+        <h2>Contact us</h2>
+        <br>
+        <form action="/mail" method="post">
+          <input type="email" name="email" class="text-input contact-input" placeholder="Your email address...">
+          <textarea rows="4" name="message" class="text-input contact-input" placeholder="Your message..."></textarea>
+          <button type="submit" class="btn btn-big contact-btn">
+            <i class="fas fa-envelope"></i>
+            Send
+          </button>
+        </form>
+      </div>
+
+    </div>
+
+    <div class="footer-bottom">
+      &copy; utmops.com | Designed by Othman Alhadiri
+    </div>
+  </div>
+  <script>
+    function togglePopup() {
+ document.getElementById("popup-1")
+  .classList.toggle("active");
+
+    var blur = document.getElementById('container');
+    blur.classList.toggle("active")
+}
+
+const realFileBtn = document.getElementById("real-file");
+const customBtn = document.getElementById("custom-button");
+const customTxt = document.getElementById("custom-text");
+
+customBtn.addEventListener("click", function() {
+  realFileBtn.click();
+});
+
+realFileBtn.addEventListener("change", function() {
+  if (realFileBtn.value) {
+    customTxt.innerHTML = realFileBtn.value.match(
+      /[\/\\]([\w\d\s\.\-\(\)]+)$/
+    )[1];
+  } else {
+    customTxt.innerHTML = "No file chosen, yet.";
+  }
+});
+
+  </script>
+</body>
+</html>
